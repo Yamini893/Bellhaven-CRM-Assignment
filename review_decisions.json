@@ -1,0 +1,47 @@
+{
+    "decisions": [
+        {
+            "proposal_id": "6db0ed5fff5a",
+            "decision": "Approved",
+            "website_name": "Bellhaven Meadows of Findlay",
+            "crm_account_id": "001UKEFGADQ8YCZ4YM",
+            "proposed_action": "Re-parent existing account",
+            "reason": "The address matches the website. The account does not have both revenue history and outstanding AR, so direct re-parenting is permitted.",
+            "website_street": "1800 N Blanchard St",
+            "crm_street": "1800 N Blanchard St",
+            "crm_parent": "",
+            "lifetime_revenue": "22000",
+            "outstanding_ar": "0"
+        },
+        {
+            "proposal_id": "3f8c61266326",
+            "decision": "Approved",
+            "source_type": "Website location",
+            "website_name": "Bellhaven of Chesterton",
+            "crm_name": "Chesterton Senior Commons",
+            "crm_account_id": "0013NUZQHQUEZ8DXEG",
+            "proposed_action": "Correct account name",
+            "reason": "Rename Chesterton Senior Commons to Bellhaven of Chesterton. The address matches and the existing parent is correct.",
+            "website_street": "1250 NW Franklin Street",
+            "crm_street": "1250 Northwest Franklin St",
+            "crm_parent": "Bellhaven Senior Living (Parent Account)",
+            "lifetime_revenue": "0",
+            "outstanding_ar": "0"
+        },
+        {
+            "proposal_id": "7268d1b2e42e",
+            "decision": "Rejected",
+            "source_type": "Website location",
+            "website_name": "Bellhaven of Ashtabula",
+            "crm_name": "Bellhaven of Ashtabula",
+            "crm_account_id": "001NXP9X46CWEPSLSV",
+            "proposed_action": "Manual verification required",
+            "reason": "The CRM street is a PO Box, not the physical website address. Do not modify the account until its identity is verified.",
+            "website_street": "3156 W Prospect Rd",
+            "crm_street": "PO Box 517",
+            "crm_parent": "Bellhaven Senior Living (Parent Account)",
+            "lifetime_revenue": "0",
+            "outstanding_ar": "0"
+        }
+    ]
+}

@@ -1,0 +1,11 @@
+{
+    "executions": [
+        {
+            "proposal_id": "3f8c61266326",
+            "action": "Correct account name",
+            "status": "COMPLETED",
+            "details": "Renamed account 0013NUZQHQUEZ8DXEG.",
+            "timestamp": "2026-11-25T02:27:06.936581+00:00"
+        }
+    ]
+}
